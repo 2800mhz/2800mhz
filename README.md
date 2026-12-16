@@ -3,7 +3,7 @@
 </h1>
 
 ---
-I had an AI write this text — I did not even read iT.
+I had an AI write this text — I did not even read it
 ### About the Architecture
 I build autonomous systems at the intersection of creative vision and raw computational power. My focus is on developing custom AI-driven tools, designing procedural workflows, and engineering scalable local infrastructure that pushes hardware limits to run heavy models autonomously.
 
